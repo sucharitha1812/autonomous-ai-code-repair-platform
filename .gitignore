@@ -1,0 +1,59 @@
+# --- Secrets & local environment (never push) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+secrets.json
+credentials.json
+credentials.yaml
+*-credentials.json
+.google-creds.json
+service-account*.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# --- LangGraph / runtime state ---
+checkpoints/
+
+# --- Logs & local run output ---
+*.log
+dry_run_full_output.log
+results_click_*.txt
+results_run_*.txt
+
+# --- Tests / coverage ---
+.coverage
+htmlcov/
+coverage.xml
+
+# --- Editors & IDEs ---
+.idea/
+# Keep optional shared recommendations; ignore local settings (may embed secrets/paths).
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Editor scratch files ---
+Untitled
