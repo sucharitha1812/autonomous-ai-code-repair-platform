@@ -591,20 +591,6 @@ Separated semantic reasoning from deterministic infrastructure operations.
 
 ---
 
-## 📄 License
-
-MIT License
-
----
-
-## 👨‍💻 Author
-
-Built by Sucharitha Reddy Gaddam
-
-- GitHub: https://github.com/sucharitha1812
-
----
-
 ## ✅ Conclusion
 
 This project demonstrates how stateful multi-agent AI systems can autonomously repair software issues using deterministic infrastructure, structured validation workflows, and iterative retry mechanisms.
